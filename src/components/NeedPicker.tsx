@@ -2,15 +2,16 @@ import React from 'react';
 import { NEED_OPTIONS, NeedOption, getWhatsAppLink } from '../data/siteData';
 import { ArrowDown, MessageCircle, Sparkles } from 'lucide-react';
 
-import serviceRelaxingImg from '../assets/images/service_relaxing_1784953138023.jpg';
-import serviceTherapeuticImg from '../assets/images/service_therapeutic_1784953146980.jpg';
-import serviceReflexologyImg from '../assets/images/service_reflexology_1784953168367.jpg';
+import realRelaxanteD from '../assets/images/real_relaxante_desktop.webp';
+import realTerapeuticaD from '../assets/images/real_terapeutica_desktop.webp';
+import realDrenagemD from '../assets/images/real_drenagem_desktop.webp';
+import realPesD from '../assets/images/real_pes_desktop.webp';
 
 const NEED_IMAGES: Record<string, string> = {
-  'relaxar-descansar': serviceRelaxingImg,
-  'aliviar-dores': serviceTherapeuticImg,
-  'desintoxicar-desinchar': serviceRelaxingImg,
-  'pes-pernas': serviceReflexologyImg,
+  'relaxar-descansar': realRelaxanteD,
+  'aliviar-dores': realTerapeuticaD,
+  'desintoxicar-desinchar': realDrenagemD,
+  'pes-pernas': realPesD,
 };
 
 interface NeedPickerProps {
@@ -54,7 +55,7 @@ export const NeedPicker: React.FC<NeedPickerProps> = ({ onSelectNeed, activeNeed
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {NEED_OPTIONS.map((need) => {
             const isSelected = activeNeedId === need.id;
-            const img = NEED_IMAGES[need.id] || serviceRelaxingImg;
+            const img = NEED_IMAGES[need.id] || realRelaxanteD;
 
             return (
               <div

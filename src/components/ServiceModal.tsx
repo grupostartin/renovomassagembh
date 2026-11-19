@@ -38,13 +38,16 @@ export const ServiceModal: React.FC<ServiceModalProps> = ({ service, onClose }) 
 
         {/* Modal Header Image */}
         <div className="relative h-36 sm:h-64 w-full overflow-hidden">
-          <img
-            src={service.image}
-            alt={service.title}
-            decoding="async"
-            className="w-full h-full object-cover"
-            referrerPolicy="no-referrer"
-          />
+          <picture>
+            {service.imageMobile && <source media="(max-width: 639px)" srcSet={service.imageMobile} />}
+            <img
+              src={service.image}
+              alt={service.title}
+              decoding="async"
+              className="w-full h-full object-cover"
+              referrerPolicy="no-referrer"
+            />
+          </picture>
           <div className="absolute inset-0 bg-gradient-to-t from-[#15140C]/90 via-[#15140C]/40 to-transparent" />
           <div className="absolute bottom-3 left-4 right-4 sm:bottom-4 sm:left-6 sm:right-6 text-[#F2F0EA]">
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full bg-[#4E7A36] text-[#F2F0EA] text-[11px] sm:text-xs font-semibold mb-1 sm:mb-2">

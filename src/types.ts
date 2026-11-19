@@ -12,6 +12,7 @@ export interface Service {
   benefits: string[];
   indications: string[];
   image: string;
+  imageMobile?: string;
   recommendedFor: string;
   contraindications?: string[];
 }

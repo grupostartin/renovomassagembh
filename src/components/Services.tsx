@@ -133,16 +133,19 @@ export const Services: React.FC<ServicesProps> = ({ activeNeedFilterId, onClearF
               <div>
                 {/* Image Container */}
                 <div 
-                  className="relative h-32 sm:h-52 w-full overflow-hidden cursor-pointer"
+                  className="relative aspect-[4/5] sm:aspect-[5/4] w-full overflow-hidden cursor-pointer"
                   onClick={() => setSelectedService(service)}
                 >
-                  <img
-                    src={service.image}
-                    alt={service.title}
-                    loading="lazy"
-                    decoding="async"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
+                  <picture>
+                    {service.imageMobile && <source media="(max-width: 639px)" srcSet={service.imageMobile} />}
+                    <img
+                      src={service.image}
+                      alt={service.title}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </picture>
                   <div className="absolute inset-0 bg-gradient-to-t from-[#15140C]/70 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
                   
                   {/* Category badge */}

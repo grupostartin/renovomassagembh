@@ -7,6 +7,18 @@ import serviceRelaxingImg from '../assets/images/service_relaxing_1784953138023.
 import serviceTherapeuticImg from '../assets/images/service_therapeutic_1784953146980.jpg';
 import serviceCranioFacialImg from '../assets/images/service_cranio_facial.png';
 import serviceHotStonesImg from '../assets/images/service_hot_stones_1784953159084.jpg';
+import realRelaxanteD from '../assets/images/real_relaxante_desktop.webp';
+import realRelaxanteM from '../assets/images/real_relaxante_mobile.webp';
+import realTerapeuticaD from '../assets/images/real_terapeutica_desktop.webp';
+import realTerapeuticaM from '../assets/images/real_terapeutica_mobile.webp';
+import realEsportivaD from '../assets/images/real_esportiva_desktop.webp';
+import realEsportivaM from '../assets/images/real_esportiva_mobile.webp';
+import realPedrasD from '../assets/images/real_pedras_desktop.webp';
+import realPedrasM from '../assets/images/real_pedras_mobile.webp';
+import realDrenagemD from '../assets/images/real_drenagem_desktop.webp';
+import realDrenagemM from '../assets/images/real_drenagem_mobile.webp';
+import realPesD from '../assets/images/real_pes_desktop.webp';
+import realPesM from '../assets/images/real_pes_mobile.webp';
 
 export const BRAND_TAGLINE = 'Cuidado, Alívio e Bem-estar.';
 export const BRAND_CONCEPT = 'Seu corpo também precisa de uma pausa.';
@@ -103,7 +115,8 @@ export const SERVICES: Service[] = [
       'Dores de cabeça tensionais',
       'Distúrbios da ATM',
     ],
-    image: serviceCranioFacialImg,
+    image: realPesD,
+    imageMobile: realPesM,
     recommendedFor: 'Pessoas com pés cansados, estresse acumulado, tensão na cabeça ou distúrbios da ATM',
   },
   {
@@ -128,7 +141,8 @@ export const SERVICES: Service[] = [
     contraindications: [
       'Pessoas sensíveis à dor',
     ],
-    image: serviceTherapeuticImg,
+    image: realEsportivaD,
+    imageMobile: realEsportivaM,
     recommendedFor: 'Praticantes de esportes, quem tem dores pós-treino ou necessita de recuperação muscular profunda',
   },
   {
@@ -151,7 +165,8 @@ export const SERVICES: Service[] = [
       'Estresse acumulado',
       'Cansaço profundo',
     ],
-    image: serviceHotStonesImg,
+    image: realPedrasD,
+    imageMobile: realPedrasM,
     recommendedFor: 'Quem procura alívio profundo de tensões acumuladas com o conforto acolhedor das pedras aquecidas',
   },
   {
@@ -175,7 +190,8 @@ export const SERVICES: Service[] = [
       'Rigidez e redução de mobilidade',
       'Desconfortos corporais',
     ],
-    image: serviceTherapeuticImg,
+    image: realTerapeuticaD,
+    imageMobile: realTerapeuticaM,
     recommendedFor: 'Quem necessita de um atendimento direcionado para soltar regiões de dor, rigidez e tensão muscular',
   },
   {
@@ -200,7 +216,8 @@ export const SERVICES: Service[] = [
       'Lipedema',
       'Grávidas a partir de 12 semanas (com liberação médica)',
     ],
-    image: serviceRelaxingImg,
+    image: realDrenagemD,
+    imageMobile: realDrenagemM,
     recommendedFor: 'Quem sofre com retenção de líquido, pernas pesadas, inchaço ou gestantes com liberação médica',
   },
   {
@@ -225,7 +242,8 @@ export const SERVICES: Service[] = [
       'Necessidade de descanso e desaceleração',
       'Busca por equilíbrio físico e mental',
     ],
-    image: serviceRelaxingImg,
+    image: realRelaxanteD,
+    imageMobile: realRelaxanteM,
     recommendedFor: 'Ideal para quem busca reduzir o estresse, acalmar a mente e restaurar o equilíbrio do corpo',
   },
 ];
