@@ -1,5 +1,6 @@
 ﻿/* eslint-disable react-hooks/exhaustive-deps */
 import { useEffect, useState, useRef, useId } from "react";
+import type * as React from "react";
 import "./GlassSurface.css";
 
 type BlendMode =
