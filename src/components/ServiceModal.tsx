@@ -67,6 +67,26 @@ export const ServiceModal: React.FC<ServiceModalProps> = ({ service, onClose }) 
             {service.fullDescription}
           </p>
 
+          {service.additionalImages && (
+            <div>
+              <h4 className="font-serif text-base sm:text-lg font-semibold text-[#15140C] mb-2 sm:mb-3">
+                Ventosas, quando indicadas
+              </h4>
+              <div className="grid grid-cols-2 gap-2 sm:gap-3">
+                {service.additionalImages.map((photo) => (
+                  <img
+                    key={photo.src}
+                    src={photo.src}
+                    alt={photo.alt}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-36 sm:h-48 object-cover rounded-xl"
+                  />
+                ))}
+              </div>
+            </div>
+          )}
+
           {/* Session duration options */}
           <div>
             <h4 className="font-serif text-base sm:text-lg font-semibold text-[#15140C] mb-2 sm:mb-3 flex items-center gap-2">

@@ -67,7 +67,7 @@ html {
 }
 
 .site-enter-blur {
-  animation: siteEntranceBlur 1.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: siteEntranceBlur 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   will-change: filter, transform, opacity;
 }
 

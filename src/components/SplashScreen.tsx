@@ -6,7 +6,9 @@ interface SplashScreenProps {
   onLeaving?: () => void;
 }
 
-const SPLASH_DURATION = 3800;
+const SPLASH_DURATION = 2000;
+const SPLASH_EXIT_DELAY = 150;
+const SPLASH_FADE_DURATION = 500;
 
 export function SplashScreen({ onFinished, onLeaving }: SplashScreenProps) {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -245,20 +247,26 @@ export function SplashScreen({ onFinished, onLeaving }: SplashScreenProps) {
   useEffect(() => {
     const interval = 25;
     let current = 0;
+    let exitDelayTimer: ReturnType<typeof setTimeout>;
+    let finishTimer: ReturnType<typeof setTimeout>;
     const timer = setInterval(() => {
       current += (interval / SPLASH_DURATION) * 100;
       if (current >= 100) {
         current = 100;
         clearInterval(timer);
-        setTimeout(() => {
+        exitDelayTimer = setTimeout(() => {
           setLeaving(true);
           onLeaving?.();
-          setTimeout(onFinished, 850);
-        }, 350);
+          finishTimer = setTimeout(onFinished, SPLASH_FADE_DURATION);
+        }, SPLASH_EXIT_DELAY);
       }
       setProgress(current);
     }, interval);
-    return () => clearInterval(timer);
+    return () => {
+      clearInterval(timer);
+      clearTimeout(exitDelayTimer);
+      clearTimeout(finishTimer);
+    };
   }, [onFinished, onLeaving]);
 
   return (
@@ -274,7 +282,7 @@ export function SplashScreen({ onFinished, onLeaving }: SplashScreenProps) {
         alignItems: "center",
         justifyContent: "center",
         zIndex: 9999,
-        transition: "opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1)",
+        transition: `opacity ${SPLASH_FADE_DURATION}ms cubic-bezier(0.4, 0, 0.2, 1), transform ${SPLASH_FADE_DURATION}ms cubic-bezier(0.4, 0, 0.2, 1)`,
         opacity: leaving ? 0 : 1,
         transform: leaving ? "scale(1.04)" : "scale(1)",
         pointerEvents: leaving ? "none" : "auto",

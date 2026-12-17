@@ -13,6 +13,7 @@ export interface Service {
   indications: string[];
   image: string;
   imageMobile?: string;
+  additionalImages?: { src: string; alt: string }[];
   recommendedFor: string;
   contraindications?: string[];
 }

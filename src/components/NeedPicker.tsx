@@ -4,13 +4,13 @@ import { ArrowDown, MessageCircle, Sparkles } from 'lucide-react';
 
 import realRelaxanteD from '../assets/images/real_relaxante_desktop.webp';
 import realTerapeuticaD from '../assets/images/real_terapeutica_desktop.webp';
-import realDrenagemD from '../assets/images/real_drenagem_desktop.webp';
+import catalogoDrenagem from '../assets/images/catalogo_drenagem.jpeg';
 import realPesD from '../assets/images/real_pes_desktop.webp';
 
 const NEED_IMAGES: Record<string, string> = {
   'relaxar-descansar': realRelaxanteD,
   'aliviar-dores': realTerapeuticaD,
-  'desintoxicar-desinchar': realDrenagemD,
+  'desintoxicar-desinchar': catalogoDrenagem,
   'pes-pernas': realPesD,
 };
 

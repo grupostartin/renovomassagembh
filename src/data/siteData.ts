@@ -11,12 +11,11 @@ import realRelaxanteD from '../assets/images/real_relaxante_desktop.webp';
 import realRelaxanteM from '../assets/images/real_relaxante_mobile.webp';
 import realTerapeuticaD from '../assets/images/real_terapeutica_desktop.webp';
 import realTerapeuticaM from '../assets/images/real_terapeutica_mobile.webp';
-import realEsportivaD from '../assets/images/real_esportiva_desktop.webp';
-import realEsportivaM from '../assets/images/real_esportiva_mobile.webp';
-import realPedrasD from '../assets/images/real_pedras_desktop.webp';
-import realPedrasM from '../assets/images/real_pedras_mobile.webp';
-import realDrenagemD from '../assets/images/real_drenagem_desktop.webp';
-import realDrenagemM from '../assets/images/real_drenagem_mobile.webp';
+import catalogoEsportiva from '../assets/images/catalogo_esportiva.jpeg';
+import catalogoPedrasQuentes from '../assets/images/catalogo_pedras_quentes.jpeg';
+import catalogoDrenagem from '../assets/images/catalogo_drenagem.jpeg';
+import catalogoVentosas1 from '../assets/images/catalogo_ventosas_1.jpeg';
+import catalogoVentosas2 from '../assets/images/catalogo_ventosas_2.jpeg';
 import realPesD from '../assets/images/real_pes_desktop.webp';
 import realPesM from '../assets/images/real_pes_mobile.webp';
 
@@ -141,8 +140,11 @@ export const SERVICES: Service[] = [
     contraindications: [
       'Pessoas sensíveis à dor',
     ],
-    image: realEsportivaD,
-    imageMobile: realEsportivaM,
+    image: catalogoEsportiva,
+    additionalImages: [
+      { src: catalogoVentosas1, alt: 'Aplicação de ventosas nas costas durante uma sessão' },
+      { src: catalogoVentosas2, alt: 'Detalhe das ventosas aplicadas nas costas' },
+    ],
     recommendedFor: 'Praticantes de esportes, quem tem dores pós-treino ou necessita de recuperação muscular profunda',
   },
   {
@@ -165,8 +167,7 @@ export const SERVICES: Service[] = [
       'Estresse acumulado',
       'Cansaço profundo',
     ],
-    image: realPedrasD,
-    imageMobile: realPedrasM,
+    image: catalogoPedrasQuentes,
     recommendedFor: 'Quem procura alívio profundo de tensões acumuladas com o conforto acolhedor das pedras aquecidas',
   },
   {
@@ -216,8 +217,7 @@ export const SERVICES: Service[] = [
       'Lipedema',
       'Grávidas a partir de 12 semanas (com liberação médica)',
     ],
-    image: realDrenagemD,
-    imageMobile: realDrenagemM,
+    image: catalogoDrenagem,
     recommendedFor: 'Quem sofre com retenção de líquido, pernas pesadas, inchaço ou gestantes com liberação médica',
   },
   {
@@ -255,14 +255,6 @@ export const COUPLE_MASSAGE = {
     'A massagem é realizada simultaneamente, no mesmo ambiente, para duas pessoas que desejam aproveitar juntas um momento de relaxamento e cuidado. Pode ser realizada por casais, amigos, mães e filhas ou qualquer dupla.',
   buttonText: 'AGENDAR MASSAGEM EM DUPLA',
   whatsappMessage: 'Olá! Gostaria de agendar uma massagem em dupla na Renovo Massagem.',
-};
-
-// ─── 8. Mensagem da Fundadora ─────────────────────────────────────────────────
-export const FOUNDER_MESSAGE = {
-  quote:
-    'Para mim, cuidar é uma forma de servir. Sou cristã e acredito que servir ao próximo também está nas coisas simples: receber com respeito, cuidar com atenção e fazer o meu trabalho com dedicação. Foi com esses valores que nasceu a Renovo.',
-  author: 'Mari Arruda',
-  role: 'Fundadora da Renovo Massagem',
 };
 
 // ─── 9. Atendimento Exclusivamente Profissional ──────────────────────────────

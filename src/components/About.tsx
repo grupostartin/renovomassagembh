@@ -45,7 +45,7 @@ export const About: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Column: Institutional narrative, Founder message & Professional commitment */}
+          {/* Right Column: Institutional narrative and professional commitment */}
           <div className="lg:col-span-7 space-y-8">
 
             <div>
